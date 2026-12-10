@@ -27,11 +27,19 @@ private final class PhysicsContactDelegateBridge: NSObject, SKPhysicsContactDele
     }
 
     func didBegin(_ contact: SKPhysicsContact) {
-        didBeginCallback?(context, skRetain(contact))
+        skDelegateKeeperLock.lock()
+        let callback = didBeginCallback
+        let callbackContext = context
+        skDelegateKeeperLock.unlock()
+        callback?(callbackContext, skRetain(contact))
     }
 
     func didEnd(_ contact: SKPhysicsContact) {
-        didEndCallback?(context, skRetain(contact))
+        skDelegateKeeperLock.lock()
+        let callback = didEndCallback
+        let callbackContext = context
+        skDelegateKeeperLock.unlock()
+        callback?(callbackContext, skRetain(contact))
     }
 }
 

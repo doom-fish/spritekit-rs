@@ -39,8 +39,8 @@ final class SKCallbackOwner {
     }
 }
 
-private let skDelegateKeeperLock = NSLock()
-private var skDelegateKeeperKey: UInt8 = 0
+let skDelegateKeeperLock = NSLock()
+private nonisolated(unsafe) var skDelegateKeeperKey: UInt8 = 0
 
 private final class SKDelegateKeeper: NSObject {
     var delegates: [ObjectIdentifier: AnyObject] = [:]

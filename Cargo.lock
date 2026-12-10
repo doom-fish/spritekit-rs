@@ -11,7 +11,7 @@ dependencies = [
 
 [[package]]
 name = "apple-metal"
-version = "0.10.4"
+version = "0.11.0"
 dependencies = [
  "apple-cf",
  "doom-fish-utils",
@@ -35,7 +35,7 @@ checksum = "22686f4785f02a4fcc856d3b3bb19bf6c8160d103f7a99cc258bddd0251dc7f2"
 
 [[package]]
 name = "spritekit-rs"
-version = "0.4.1"
+version = "0.5.0"
 dependencies = [
  "apple-cf",
  "apple-metal",

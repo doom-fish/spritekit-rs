@@ -1,6 +1,6 @@
 [package]
 name = "spritekit-rs"
-version = "0.4.1"
+version = "0.5.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 homepage = "https://github.com/doom-fish/spritekit-rs"
@@ -43,7 +43,7 @@ cargo-clippy = []
 
 [dependencies]
 libc = "0.2"
-apple-metal = { path = "../apple-metal-rs", version = ">=0.10, <0.11" }
+apple-metal = { path = "../apple-metal-rs", version = "0.11.0" }
 apple-cf = { path = "../apple-cf-rs", version = "0.12.0" }
 doom-fish-utils = { path = "../doom-fish-utils", version = "0.5.0" }
 

@@ -8,7 +8,7 @@ Safe Rust bindings for Apple's [SpriteKit](https://developer.apple.com/documenta
 
 ```toml
 [dependencies]
-spritekit-rs = "0.4"
+spritekit-rs = "0.5"
 ```
 
 The library is imported as `spritekit`. It needs macOS 11 or later, Rust 1.83 or later, and a Swift toolchain (Xcode or the Command Line Tools), which `build.rs` uses to compile the bundled Swift bridge.

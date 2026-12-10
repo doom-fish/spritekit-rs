@@ -138,7 +138,7 @@ fn advanced_nodes_and_shader_smoke() {
     let _ = TextureAtlas::named("MissingAtlas");
     let _ = ReferenceNode::with_file_named("missing-reference.sks");
     if let Some(reference) =
-        ReferenceNode::with_url_path("/Users/perjohansson/dev/spritekit-rs/missing-reference.sks")
+        ReferenceNode::with_url_path("/nonexistent/spritekit-rs/missing-reference.sks")
     {
         reference.resolve_reference_node();
     }

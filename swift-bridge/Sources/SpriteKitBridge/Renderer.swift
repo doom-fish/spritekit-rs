@@ -43,7 +43,7 @@ public func sk_render_pass_descriptor_new_for_texture(
 }
 
 private let skRendererCreationLock = NSLock()
-private var skRendererDeviceKey: UInt8 = 0
+private nonisolated(unsafe) var skRendererDeviceKey: UInt8 = 0
 
 @_cdecl("sk_renderer_new")
 public func sk_renderer_new(_ deviceHandle: UnsafeMutableRawPointer?) -> UnsafeMutableRawPointer? {
